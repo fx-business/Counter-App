@@ -1,0 +1,31 @@
+#countLabel {
+    text-align: center;
+    display: block;
+    font-size: 10em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(8, 239, 247);
+    margin-top: 30vh;
+}
+
+#btnContainer {
+    text-align: center;
+}
+
+.buttons {
+    padding: 10px 20px;
+    font-size: 1.5em;
+    background-color: rgb(3, 135, 168);
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.buttons:hover {
+     background-color: rgb(43, 165, 235);
+}
+
+body {
+    background-image: url('https://e0.pxfuel.com/wallpapers/703/894/desktop-wallpaper-ultra-minimal-blue-dark-blue-minimalist.jpg');
+    background-size: cover;
+}
